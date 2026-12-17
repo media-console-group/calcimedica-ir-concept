@@ -405,6 +405,10 @@ footer{background:var(--deep-2)}
   #investors table.fin th,#investors table.fin td{padding:11px 7px;font-size:.88rem}
   #investors table.fin th[scope=col]{white-space:normal}
 }
+
+/* the generated nav button prints a typed "->"; draw the same arrow as the hero button */
+.site-nav .arw{font-size:0}
+.site-nav .arw::after{content:"\2192";font-size:.875rem}
 /* mc:surface */
 /* ===== CalciMedica surface system: the logo's dots as printed stock.
    white = head wash over a printed dot screen; tint = BLIND WHITE dot screen; purple = negative dots and a low glow.
